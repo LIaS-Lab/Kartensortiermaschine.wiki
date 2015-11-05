@@ -12,7 +12,7 @@
 ...
 
 ## Lösungen
-
+| ----------- | ----------------------- | -------- | -------- |
 | Funktion 1  | Lösung a für Funktion 1 | Lösung b | Lösung c | 
 | Funktion 2  | Lösung d für Funktion 1 | ...      | ...      |
 | ...         | ...                     | ...      | ...      |
