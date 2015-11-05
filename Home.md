@@ -11,8 +11,8 @@
 ## Funktionen
 * Funktion 1
 * Funktion 2
-** Unterfunktion 2.a
-*Funktion 3
+    * Unterfunktion 2.a
+* Funktion 3
 
 ## Lösungen
 |             |                         |          |          |
