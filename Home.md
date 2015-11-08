@@ -10,7 +10,13 @@
 | allgemein nach Kriterien (Farbe, Muster, etc.)                                      | verstehe die Idee nicht            | siehe 1                                      |
 | Mehr Krtierien, z.B. # Fingerabdrücke oder Wahrscheinlichkeit, um Poker zu erhalten | Also ID für die Ablage?            |                                              |
 
-
+| Karten sortieren                                       | Karten mischen                                           | Karten glätten                                                                          |
+|--------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| gute Idee! Sehr kreativ! Wäre ich nicht drauf gekommen | Praktisch, sollte aber nicht höchste Priorität haben.    | Werden sie etwa von der Sortiermaschine geknickt? Wenn ja, dann ist das eine gute Idee. |
+| !!!                                                    | aber an zweiter Stelle.                                  | Wenn nein ist es eine gute Idee                                                         |
+| sortieren nach verschiedenen Farben etc.               | sinnvolle Funktion, Priorität ähnlich wie bei sortieren. | Definitiv gute Idee, Karten bleiben nie glatt, geknickte/kaputte Karten neu drucken     |
+| leider geil...                                         | Find ich gut.                                            | Also Anschluss an Drucker? Klingt praktisch...                                          |
+| Super geil                                             | Länge des Mischens?                                      |                                                                                         |
 
 ## Kundenwunsch
 ...in Kurz: Was soll gebaut werden?...
