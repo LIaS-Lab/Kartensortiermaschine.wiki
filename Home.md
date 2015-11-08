@@ -34,6 +34,16 @@
 | Braucht man sowas wirklich?                        | Gute Idee, vielleicht nach Kriterien | Ausgabe nach oder bei dem Mischen?                     |
 | gut, muss aber präzisiert werden!                  | Nicht höchste Priorität              | gut                                                    |
 
+
+| einzelne Karten bewegen | zwei Karten vergleichen (bzw. mehrere)              | erkennen, ob Stapel vollkommen sortiert ist                                       |
+|-------------------------|-----------------------------------------------------|-----------------------------------------------------------------------------------|
+| wohin bewegen?          | Klingt gut, vllt gleiche Karten zusammen packen     | Könnte eine hohe Laufzeit haben, je nach welchen Kriterium                        |
+| ausspucken?             | Gruppen erstellen und diese dort verpacken          | Kriterien vorgeben, bzw. Profis Möglichkeit geben selber Kriterien vorzuschreiben |
+| wohin denn? im Stapel?  | Gute Idee, aber macht das wirklich Sinn?            | Gute Idee, vielleicht mit Datenbank verbinden?                                    |
+| Idee ist unpräzise      | inwiefern?                                          | Für Sortieren notwendig                                                           |
+| Gute Idee               | gleiche Karten kommen immer auf den gleichen Stapel |                                                                                   |
+
+
 ## Kundenwunsch
 ...in Kurz: Was soll gebaut werden?...
 
