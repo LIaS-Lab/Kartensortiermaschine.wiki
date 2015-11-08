@@ -44,6 +44,13 @@
 | Gute Idee               | gleiche Karten kommen immer auf den gleichen Stapel |                                                                                   |
 
 
+| Mischen                                                                      | Datenbankanbindung                                                          | Bilder scannen                                   |
+|------------------------------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------|
+| "Sortieren", Wir bauen eine Kartensortiermaschine, keine Kartenmischmaschine | Eine gute Idee, um Karten später schneller wieder zu finden                 | Evtl. mit dem Datenbankeintrag verknüpfen        |
+| Könnte ja trotzdem ein Mix aus beidem werden (Mischen und sortieren)         | Gute Idee                                                                   | Bilder sollten sich nur auf Kartengröße beziehen |
+| gute Idee, aber nicht höchste Priorität                                      | nicht schlecht, aber verschiedene Kartentypen brauchen verschiedene Formate | Was, wenn nur Text auf Karte ist?                |
+| hat Priorität                                                                | Gute Idee                                                                   | Text kann man auch scannen                       |
+| gleiche Priorität wie sortieren!                                             | Leider geil...                                                              |                                                  |
 ## Kundenwunsch
 ...in Kurz: Was soll gebaut werden?...
 
