@@ -18,6 +18,16 @@
 | leider geil...                                         | Find ich gut.                                            | Also Anschluss an Drucker? Klingt praktisch...                                          |
 | Super geil                                             | Länge des Mischens?                                      |                                                                                         |
 
+| Verschiedene Sortieralgorithmen zur Auswahl | Raum zum Lagern übrig gebliebener Karten                 | Kartendruckmaschine                                            |
+|---------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------|
+| Jo                                          | es sollte keine Karte beim Sortieren übrig bleiben       | gute Idee                                                      |
+| Jo                                          | höchstens als Zwischenlager                              | würde die Maschine stark vergrößern. Wie soll gedruckt werden? |
+| Jo                                          | Kriterien und Anforderungen? Stack? Zwischenlager Größe? | Dafür gibt's Drucker!                                          |
+| Jo                                          | Wenn nicht möglich den Benutzer fragen.                  | Jo (Kosten für Tinte)                                          |
+| Jo                                          | Das bringt glaube ich keinem Was                         |                                                                |
+
+
+
 ## Kundenwunsch
 ...in Kurz: Was soll gebaut werden?...
 
