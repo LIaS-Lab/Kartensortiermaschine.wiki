@@ -26,7 +26,13 @@
 | Jo                                          | Wenn nicht möglich den Benutzer fragen.                  | Jo (Kosten für Tinte)                                          |
 | Jo                                          | Das bringt glaube ich keinem Was                         |                                                                |
 
-
+| Karten in 10 verschiedene Fächer sortieren         | Karten mischen                       | In einem sortierten Stapel Karten ausgeben             |
+|----------------------------------------------------|--------------------------------------|--------------------------------------------------------|
+| Welchen Zweck hat das?                             | -                                    | sortieren lassen nach Kriterien (Farben, Muster, etc.) |
+| Wieso 10 Fächer und nicht 2 oder 100?              | Find ich gut                         | Kriterien und Ausgabe klingt gut                       |
+| Verstellbare Fächer? Möglichkeit mehr hinzuzufügen | Einstellen wie lange gemischt wird   | Anzahl (ohne Krietieren, z.B. 10, also die ersten 10)  |
+| Braucht man sowas wirklich?                        | Gute Idee, vielleicht nach Kriterien | Ausgabe nach oder bei dem Mischen?                     |
+| gut, muss aber präzisiert werden!                  | Nicht höchste Priorität              | gut                                                    |
 
 ## Kundenwunsch
 ...in Kurz: Was soll gebaut werden?...
